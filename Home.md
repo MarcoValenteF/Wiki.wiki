@@ -18,4 +18,47 @@ uma terceira linha
 
 uma quarta linha, separada com uma linha branca das anteriores
 
+# Lista
 
+As listas são criadas utilizando +, -, *
+
+* item 1
+* item 2
++ item 3
+- item 4
+
+Na pratica utiliza-se simbolos diferentes para níveis diferentes.
+
+* item 1
+  + sub-item 1.1
+  + sub-item 1.2
+    - sub-item 1.1
+  + sub-item 1.3
+* item 2
+
+## Listas numeradas
+
+1. batatas
+2. cebolas
+3. alface
+
+1. polvo
+2. choco
+3. lulas 
+
+para criar sub-nivel
+
+1. item 1
+   1. item 1.1
+   2. item 1.2
+2. item 2
+
+# Realces
+
+_italico_ pode ser obtido metendo a palavra/frase pretendida entre um _ no inicio e outro _ no fim, utilizando um * no inicio e outro * no fim. _isto é italico_, *e *isto tambem*
+
+__negrito__ pode ser obtido metendo a palavra/frase pretendida entre dois _ no inicio e outros dois _ no fim, utilizando dois * no inicio e outros dois * no fim. _isto é __negrito__ , e **isto tambem**
+
+~~texto rasurado~~ está rasturado porque tem dois ~ no iniciomemoutros dois ~~ no fim
+
+``texto de espaçamento fixo`` consegue-se metendo dois ` no inicio e dois ` no fim.
