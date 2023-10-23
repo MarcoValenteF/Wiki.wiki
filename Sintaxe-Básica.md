@@ -62,3 +62,11 @@ __negrito__ pode ser obtido metendo a palavra/frase pretendida entre dois _ no i
 ~~texto rasurado~~ está rasturado porque tem dois ~ no iniciomemoutros dois ~~ no fim
 
 ``texto de espaçamento fixo`` consegue-se metendo dois ` no inicio e dois ` no fim.
+
+## Links
+
+Para criar Links
+
+* Link para um site: [GitHub](https://github.com)
+* Link para uma secção na mesma página: [voltar para o inicio](#a-sintaxe-básica-do-markdown)
+* Link para um ficheiro para o repositório [README](blob/main/README.md)
