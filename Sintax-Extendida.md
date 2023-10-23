@@ -10,11 +10,25 @@ Número | Nome | Código Postal | Morada
 
 ## Emojis
 
-utiliza se os : no incio e no fim :100: 👎 👎
+utiliza se os : no incio e no fim :100:
 
 # Lista de tarefas
 
- - [ ] estudar aulas de git
- - [ ] estudar a formatação markdown
- - [x] entregar TP1
+- [ ] estudar aulas de git
+- [ ] estudar a formatação markdown
+- [x] entregar TP1
 
+## Alertas (no GitHub)
+
+> [!NOTE]
+> Uma nota no documento
+
+> [!IMPORTANT]
+> Uma nota importante
+
+> [!WARNING]
+> Uma nora de aviso
+
+---
+
+Voltar para a página da [sintax basica](./Sintaxe-B%C3%A1sica)
