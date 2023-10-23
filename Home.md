@@ -10,7 +10,7 @@ usando 2 # criamos um titulo de nível 2
 
 tem um maximo de nivel 6 (######).
 
-# Paragrafos
+## Paragrafos
 
 uma linha
 outra linha 
@@ -18,7 +18,7 @@ uma terceira linha
 
 uma quarta linha, separada com uma linha branca das anteriores
 
-# Lista
+## Lista
 
 As listas são criadas utilizando +, -, *
 
@@ -36,7 +36,7 @@ Na pratica utiliza-se simbolos diferentes para níveis diferentes.
   + sub-item 1.3
 * item 2
 
-## Listas numeradas
+### Listas numeradas
 
 1. batatas
 2. cebolas
@@ -53,7 +53,7 @@ para criar sub-nivel
    2. item 1.2
 2. item 2
 
-# Realces
+## Realces
 
 _italico_ pode ser obtido metendo a palavra/frase pretendida entre um _ no inicio e outro _ no fim, utilizando um * no inicio e outro * no fim. _isto é italico_, *e *isto tambem*
 
