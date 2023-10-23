@@ -69,4 +69,4 @@ Para criar Links
 
 * Link para um site: [GitHub](https://github.com)
 * Link para uma secção na mesma página: [voltar para o inicio](#a-sintaxe-básica-do-markdown)
-* Link para um ficheiro para o repositório [README](..blob/main/README.md)
+* Link para um ficheiro para o repositório [README](../blob/main/README.md)
