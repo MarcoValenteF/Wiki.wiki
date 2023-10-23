@@ -76,5 +76,7 @@ Utilizando links de referencia:
 
 [GitHub]: http://github.com
 [Google]: http://google.com
-[ualg]: http://ualg.com
+[Ualg]: http://ualg.com
+
+Podem utilizar o [Site do Google][Google] para ober a informação sobre o [UALG][Ualg] e o [GitHub]
 
