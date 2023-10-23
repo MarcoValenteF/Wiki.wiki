@@ -84,3 +84,24 @@ Inserir uma imagem é como um link, mas precedido de um ponto de exclamação !
 
 ![Ualg](https://eduportugal.eu/wp-content/uploads/2020/05/logo_ualg-institucional-263x263.png)
 
+## Código
+
+Para inserir código numa linha mete-se o código entre `print("hello world")` ...
+
+Para inserir blocos de código de código mete-se entre ```(três)
+
+```Python
+if __name__ == '__name__':
+    print("Hello World!")
+```
+
+## Citação de texto 
+
+Para 'citar' um texto deve-se iniciar a linha com >
+
+> era uma vez
+> uma turma de TI
+> que queria um intervalo
+>
+> deixei esta linha em branco
+> antes desta
