@@ -80,3 +80,7 @@ Utilizando links de referencia:
 
 Podem utilizar o [Site do Google][Google] para ober a informação sobre o [UALG][Ualg] e o [GitHub]
 
+Inserir uma imagem é como um link, mas precedido de um ponto de exclamação !
+
+![Ualg](https://eduportugal.eu/wp-content/uploads/2020/05/logo_ualg-institucional-263x263.png)
+
