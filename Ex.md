@@ -21,7 +21,7 @@ Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respei
 
 ### _**Docente**_
 * **Nome**: BBBB
-* "E-mail":[BBBB@ualg.pt](mailto:AAAA@ualg.pt)
+* "E-mail":[BBBB@ualg.pt](mailto:BBBB@ualg.pt)
 
 ### _**Objectivos**_
 Esta disciplina pretende introduzir os conceitos e tecnologias de programação. (...)
@@ -40,8 +40,13 @@ int main(){
 ## **Matematica**
 
 ### _**Info**_
+* 1º ano / 1 º Semestre 
+* 5 ETCS
 
 ### _**Docente**_
+* **Nome**: CCCC
+* "E-mail":[CCCC@ualg.pt](mailto:CCCC@ualg.pt)
 
 ### _**Objectivos**_
+Esta disciplina pretende introduzir os conceitos matemáticos. (...)
 
